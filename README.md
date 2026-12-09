@@ -16,7 +16,7 @@ Creo en la soberanía tecnológica y en la optimización de sistemas mediante he
 
 ## Video de presentacion
 
-<video src="https://billones142.github.io/Presentacion.mp4" width="320" controls></video>
+<video src="https://stefanomerinoderui.github.io/Presentacion.mp4" width="320" controls></video>
 
 ---
 
@@ -40,7 +40,7 @@ Creo en la soberanía tecnológica y en la optimización de sistemas mediante he
 **Descripción:** Configuración avanzada de entorno de escritorio en Arch Linux utilizando Hyprland, optimizando la productividad mediante scripts personalizados.
 * **Tecnologías:** Lua, Bash, Hyprland.
 * **Valor:** Eficiencia en el flujo de trabajo de desarrollo.
-* **Enlace:** [Link a mis Dotfiles](https://github.com/Billones142/dotfiles)
+* **Enlace:** [Link a mis Dotfiles](https://github.com/stefanomerinoderui/dotfiles)
 
 ### 3. Sistema Anti-cheat a nivel de Kernel (Linux)
 **Descripción:** Proyecto final de carrera, todavia en desarrollo. Investigación y desarrollo de un sistema de seguridad para videojuegos que opera en el espacio de kernel de distribuciones GNU/Linux para detectar manipulaciones de memoria y procesos.
@@ -51,7 +51,7 @@ Creo en la soberanía tecnológica y en la optimización de sistemas mediante he
 **Descripción:** Optimización y gestión de firmware personalizado para impresión 3D, integrando un sistema de control basado en Klipper y un mecanismo de respaldo automatizado.
 * **Tecnologías:** Klipper/Marlin, Jinja2, GitHub Actions, Linux (SBC).
 * **Valor:** Automatización de flujos de trabajo, control de versiones de configuraciones críticas y mantenimiento preventivo de infraestructura de hardware.
-* **Backup Klipper Artillery SW X1:** [Backup](https://github.com/Billones142/Artillery-SW-X1)
+* **Backup Klipper Artillery SW X1:** [Backup](https://github.com/stefanomerinoderui/Artillery-SW-X1)
 
 ### 5. Sistema de Auditoría y Digitalización de Votos (OCR + Web)
 **Descripción:** Desarrollo de una plataforma integral para agilizar el recuento de votos mediante la digitalización de telegramas electorales. El sistema utiliza IA (OCR) para extraer datos automáticamente, permitiendo la verificación humana y la visualización de resultados en tiempo real.
@@ -62,14 +62,14 @@ Creo en la soberanía tecnológica y en la optimización de sistemas mediante he
 
 ## 📄 Currículum Vitae
 Puedes descargar mi CV detallado en formato PDF aquí:
-[📥 Descargar CV](CV_Stefano_Merino_Docker_Infraestructura.pdf)
+[📥 Descargar CV](CV_Stefano_Merino_De_Rui.pdf)
 
 ---
 
 ## ✉️ Contacto
-* **LinkedIn:** [linkedin.com/in/tu-perfil](https://www.linkedin.com/in/stefano-merino-de-rui-b9a744213)
-* **GitHub:** [@Billones142](https://github.com/Billones142)
+* **LinkedIn:** [linkedin.com/in/stefanomerinoderui](https://www.linkedin.com/in/stefanomerinoderui/)
+* **GitHub:** [@stefanomerinoderui](https://github.com/stefanomerinoderui)
 * **Email:** stefanomerinoderui@gmail.com
 
 ---
-*Última actualización: Marzo 2026*
+*Última actualización: Diciembre 2026*
