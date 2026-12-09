@@ -62,14 +62,14 @@ Creo en la soberanía tecnológica y en la optimización de sistemas mediante he
 
 ## 📄 Currículum Vitae
 Puedes descargar mi CV detallado en formato PDF aquí:
-[📥 Descargar CV](CV_Stefano_Merino_Docker_Infraestructura.pdf)
+[📥 Descargar CV](CV_Stefano_Merino_De_Rui.pdf)
 
 ---
 
 ## ✉️ Contacto
-* **LinkedIn:** [linkedin.com/in/tu-perfil](https://www.linkedin.com/in/stefano-merino-de-rui-b9a744213)
+* **LinkedIn:** [linkedin.com/in/stefanomerinoderui](https://www.linkedin.com/in/stefanomerinoderui/)
 * **GitHub:** [@Billones142](https://github.com/Billones142)
 * **Email:** stefanomerinoderui@gmail.com
 
 ---
-*Última actualización: Marzo 2026*
+*Última actualización: Diciembre 2026*
